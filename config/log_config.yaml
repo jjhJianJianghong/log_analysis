@@ -1,0 +1,16 @@
+# 数据路径配置
+data:
+  raw: ./data/raw/incident_event_log.csv # Kaggle 原始数据路径
+  processed: ./data/processed/cleaned_logs.parquet # 清洗后数据存储路径
+  external: ./data/external # 备用外部数据（如模拟日志）
+
+# 时间字段配置（根据Kaggle数据集字段名调整）
+time_fields:
+  opened: "opened_at" # 原始数据中的”打开时间“字段名
+  resolved: "resolved_at" #原始数据中的“关闭时间”字段名
+
+# 可视化配置
+visualization:
+  output_dir: ./reports/visualizations # 可视化结果保存路经
+  wordcloud_path: ./reports/visualizations/wordcloud.png # 词云图路径
+  time_series_path: ./reports/visualizations/time_series.png # 时间序列图路径

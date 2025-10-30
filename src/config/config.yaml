@@ -1,0 +1,7 @@
+kafka:
+  servers:
+  - localhost:9092
+log_dir: B:\log_analysis\src\logs
+paths:
+  processed_data_path: B:\log_analysis\src\data\processed\data.parquet
+  raw_data_path: B:\log_analysis\src\data\raw\data.xlsx

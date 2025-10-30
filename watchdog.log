@@ -1,0 +1,99 @@
+2025-04-28 22:11:01,321 - INFO - º‡øÿ∑˛ŒÒ“—∆Ù∂Ø
+2025-04-28 22:11:01 - __main__ - INFO - º‡øÿ∑˛ŒÒ“—∆Ù∂Ø
+2025-04-28 22:17:59,808 - INFO - Ω” ’µΩ÷–∂œ–≈∫≈£¨’˝‘⁄Õ£÷π∑˛ŒÒ...
+2025-04-28 22:17:59 - __main__ - INFO - Ω” ’µΩ÷–∂œ–≈∫≈£¨’˝‘⁄Õ£÷π∑˛ŒÒ...
+2025-05-10 23:02:20 - root - ERROR - Âä†ËΩΩÈÖçÁΩÆÊñá‰ª∂Â§±Ë¥•Ôºö[Errno 2] No such file or directory: 'config.yaml'
+2025-05-10 23:08:57 - root - ERROR - Âä†ËΩΩÈÖçÁΩÆÊñá‰ª∂Â§±Ë¥•Ôºö[Errno 2] No such file or directory: 'config.yaml'
+2025-05-10 23:09:04 - root - ERROR - Âä†ËΩΩÈÖçÁΩÆÊñá‰ª∂Â§±Ë¥•Ôºö[Errno 2] No such file or directory: 'config.yaml'
+2025-05-10 23:15:29 - root - ERROR - Âä†ËΩΩÈÖçÁΩÆÊñá‰ª∂Â§±Ë¥•Ôºö[Errno 2] No such file or directory: 'config.yaml'
+2025-05-10 23:19:32 - root - ERROR - Âä†ËΩΩÈÖçÁΩÆÊñá‰ª∂Â§±Ë¥•Ôºö[Errno 2] No such file or directory: 'config.yaml'
+2025-05-24 17:56:55 - kafka.producer.kafka - DEBUG - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Starting Kafka producer
+2025-05-24 17:56:55 - kafka.metrics.metrics - DEBUG - Added sensor with name connections-closed
+2025-05-24 17:56:55 - kafka.metrics.metrics - DEBUG - Added sensor with name connections-created
+2025-05-24 17:56:55 - kafka.metrics.metrics - DEBUG - Added sensor with name select-time
+2025-05-24 17:56:55 - kafka.metrics.metrics - DEBUG - Added sensor with name io-time
+2025-05-24 17:56:55 - kafka.client - DEBUG - Attempting to check version with node bootstrap-0
+2025-05-24 17:56:55 - kafka.client - DEBUG - Initiating connection to node bootstrap-0 at localhost:9092
+2025-05-24 17:56:55 - kafka.metrics.metrics - DEBUG - Added sensor with name bytes-sent-received
+2025-05-24 17:56:55 - kafka.metrics.metrics - DEBUG - Added sensor with name bytes-sent
+2025-05-24 17:56:55 - kafka.metrics.metrics - DEBUG - Added sensor with name bytes-received
+2025-05-24 17:56:55 - kafka.metrics.metrics - DEBUG - Added sensor with name request-latency
+2025-05-24 17:56:55 - kafka.metrics.metrics - DEBUG - Added sensor with name throttle-time
+2025-05-24 17:56:55 - kafka.metrics.metrics - DEBUG - Added sensor with name node-bootstrap-0.bytes-sent
+2025-05-24 17:56:55 - kafka.metrics.metrics - DEBUG - Added sensor with name node-bootstrap-0.bytes-received
+2025-05-24 17:56:55 - kafka.metrics.metrics - DEBUG - Added sensor with name node-bootstrap-0.latency
+2025-05-24 17:56:55 - kafka.metrics.metrics - DEBUG - Added sensor with name node-bootstrap-0.throttle
+2025-05-24 17:56:55 - kafka.conn - DEBUG - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connecting> [unspecified None]>: creating new socket
+2025-05-24 17:56:55 - kafka.conn - DEBUG - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: setting socket option (6, 1, 1)
+2025-05-24 17:56:55 - kafka.conn - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2025-05-24 17:56:55 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:56:55 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:56:56 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:56:56 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:56:56 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:56:56 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:56:56 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:56:57 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:56:57 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:56:57 - kafka.client - DEBUG - Timeouts: user 149.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:56:57 - kafka.client - DEBUG - Failed to identify api_version after connection attempt to <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>
+2025-05-24 17:57:27 - kafka.producer.kafka - DEBUG - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Starting Kafka producer
+2025-05-24 17:57:27 - kafka.metrics.metrics - DEBUG - Added sensor with name connections-closed
+2025-05-24 17:57:27 - kafka.metrics.metrics - DEBUG - Added sensor with name connections-created
+2025-05-24 17:57:27 - kafka.metrics.metrics - DEBUG - Added sensor with name select-time
+2025-05-24 17:57:27 - kafka.metrics.metrics - DEBUG - Added sensor with name io-time
+2025-05-24 17:57:27 - kafka.client - DEBUG - Attempting to check version with node bootstrap-0
+2025-05-24 17:57:27 - kafka.client - DEBUG - Initiating connection to node bootstrap-0 at localhost:9092
+2025-05-24 17:57:27 - kafka.metrics.metrics - DEBUG - Added sensor with name bytes-sent-received
+2025-05-24 17:57:27 - kafka.metrics.metrics - DEBUG - Added sensor with name bytes-sent
+2025-05-24 17:57:27 - kafka.metrics.metrics - DEBUG - Added sensor with name bytes-received
+2025-05-24 17:57:27 - kafka.metrics.metrics - DEBUG - Added sensor with name request-latency
+2025-05-24 17:57:27 - kafka.metrics.metrics - DEBUG - Added sensor with name throttle-time
+2025-05-24 17:57:27 - kafka.metrics.metrics - DEBUG - Added sensor with name node-bootstrap-0.bytes-sent
+2025-05-24 17:57:27 - kafka.metrics.metrics - DEBUG - Added sensor with name node-bootstrap-0.bytes-received
+2025-05-24 17:57:27 - kafka.metrics.metrics - DEBUG - Added sensor with name node-bootstrap-0.latency
+2025-05-24 17:57:27 - kafka.metrics.metrics - DEBUG - Added sensor with name node-bootstrap-0.throttle
+2025-05-24 17:57:27 - kafka.conn - DEBUG - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connecting> [unspecified None]>: creating new socket
+2025-05-24 17:57:27 - kafka.conn - DEBUG - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: setting socket option (6, 1, 1)
+2025-05-24 17:57:27 - kafka.conn - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2025-05-24 17:57:27 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:57:27 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:57:28 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:57:28 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:57:28 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:57:28 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:57:28 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:57:29 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:57:29 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:57:29 - kafka.client - DEBUG - Timeouts: user 165.000000, metadata inf, idle connection inf, request inf
+2025-05-24 17:57:29 - kafka.client - DEBUG - Failed to identify api_version after connection attempt to <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>
+2025-05-25 13:31:14 - kafka.producer.kafka - DEBUG - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Starting Kafka producer
+2025-05-25 13:31:14 - kafka.metrics.metrics - DEBUG - Added sensor with name connections-closed
+2025-05-25 13:31:14 - kafka.metrics.metrics - DEBUG - Added sensor with name connections-created
+2025-05-25 13:31:14 - kafka.metrics.metrics - DEBUG - Added sensor with name select-time
+2025-05-25 13:31:14 - kafka.metrics.metrics - DEBUG - Added sensor with name io-time
+2025-05-25 13:31:14 - kafka.client - DEBUG - Attempting to check version with node bootstrap-0
+2025-05-25 13:31:14 - kafka.client - DEBUG - Initiating connection to node bootstrap-0 at localhost:9092
+2025-05-25 13:31:14 - kafka.metrics.metrics - DEBUG - Added sensor with name bytes-sent-received
+2025-05-25 13:31:14 - kafka.metrics.metrics - DEBUG - Added sensor with name bytes-sent
+2025-05-25 13:31:14 - kafka.metrics.metrics - DEBUG - Added sensor with name bytes-received
+2025-05-25 13:31:14 - kafka.metrics.metrics - DEBUG - Added sensor with name request-latency
+2025-05-25 13:31:14 - kafka.metrics.metrics - DEBUG - Added sensor with name throttle-time
+2025-05-25 13:31:14 - kafka.metrics.metrics - DEBUG - Added sensor with name node-bootstrap-0.bytes-sent
+2025-05-25 13:31:14 - kafka.metrics.metrics - DEBUG - Added sensor with name node-bootstrap-0.bytes-received
+2025-05-25 13:31:14 - kafka.metrics.metrics - DEBUG - Added sensor with name node-bootstrap-0.latency
+2025-05-25 13:31:14 - kafka.metrics.metrics - DEBUG - Added sensor with name node-bootstrap-0.throttle
+2025-05-25 13:31:14 - kafka.conn - DEBUG - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connecting> [unspecified None]>: creating new socket
+2025-05-25 13:31:14 - kafka.conn - DEBUG - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: setting socket option (6, 1, 1)
+2025-05-25 13:31:14 - kafka.conn - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2025-05-25 13:31:14 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-25 13:31:15 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-25 13:31:15 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-25 13:31:15 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-25 13:31:15 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-25 13:31:15 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-25 13:31:16 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-25 13:31:16 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-25 13:31:16 - kafka.client - DEBUG - Timeouts: user 200.000000, metadata inf, idle connection inf, request inf
+2025-05-25 13:31:16 - kafka.client - DEBUG - Timeouts: user 150.000000, metadata inf, idle connection inf, request inf
+2025-05-25 13:31:16 - kafka.client - DEBUG - Failed to identify api_version after connection attempt to <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>
